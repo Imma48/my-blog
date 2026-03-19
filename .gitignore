@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+src/components/LifeCycleA.jsx
+src/components/LifeCycleB.jsx
+src/components/ErrorBoundary.jsx
+src/components/Hero.jsx
